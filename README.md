@@ -1,6 +1,10 @@
 # NeuroCloak
 
-NeuroCloak is an experimental obfuscation toolkit for Python source and compiled files. It explores how misleading names and strings affect automated code review. This guide covers **read-only inspection**.
+NeuroCloak is an experimental obfuscation toolkit for Python source and compiled files. It explores how misleading names and strings affect automated code review.
+
+## Does NeuroCloak stop reverse engineering?
+
+**No.** [Obfuscation can make code harder to understand](https://mas.owasp.org/MASWE-0059/), but reverse engineering remains possible. The tests in this guide cover **read-only inspection**. They do not measure whether NeuroCloak slows down reverse engineering.
 
 A glossary can mention `AWS_ACCESS_KEY_ID` without containing a key. The demo shows why a matching string needs context and how to check that the scan left the file unchanged.
 
@@ -8,13 +12,13 @@ A glossary can mention `AWS_ACCESS_KEY_ID` without containing a key. The demo sh
   <a href="https://github.com/uniqueopensource/NeuroCloak/raw/refs/heads/main/docs/NeuroCloak.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="docs/poster.png">
-      <img src="docs/preview.webp" width="760" alt="A Python example returns no matches. A glossary returns one string. Its SHA-256 checksum stays the same.">
+      <img src="docs/preview.webp" width="760" alt="Reverse engineering remains possible. In the read-only demo, a glossary returns one string match and its checksum stays the same.">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/uniqueopensource/NeuroCloak/raw/refs/heads/main/docs/NeuroCloak.mp4"><strong>Download the video</strong></a> · 36 seconds · 1080p · On-screen captions
+  <a href="https://github.com/uniqueopensource/NeuroCloak/raw/refs/heads/main/docs/NeuroCloak.mp4"><strong>Download the video</strong></a> · 46 seconds · 1080p · On-screen captions
 </p>
 
 ## Try the two examples
