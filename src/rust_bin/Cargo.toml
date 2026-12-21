@@ -1,0 +1,29 @@
+[package]
+name = "rust_bin"
+version = "1.0.0"
+edition = "2021"
+description = "NeuroCloak binary decoy injection core (PyO3 extension module `_rust_bin`)"
+license = "MIT"
+publish = false
+
+[lib]
+name = "_rust_bin"
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module", "abi3-py311"] }
+goblin = "0.9"
+# LIEF's Rust bindings ship as a wheel with a vendored libLIEF.a; the build
+# script below locates it automatically via `python -m pip show lief`.
+lief = "0.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = { version = "0.8", features = ["small_rng"] }
+
+[build-dependencies]
+anyhow = "1"
+
+[profile.release]
+lto = true
+strip = true

@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+# ---------------------------------------------------------------------------
+# NeuroCloak - defensive "Anti-AI-RE" obfuscation toolkit.
+#
+# The Rust core (src/rust_bin) is OPTIONAL at build time.  The pure-Python
+# package installs everywhere; the binary-injection extension module
+# (`neurocloak._rust_bin`) is built automatically when a Rust toolchain and
+# `setuptools-rust` are available (see README.md -> "Building the Rust core").
+# ---------------------------------------------------------------------------
+
+[project]
+name = "neurocloak"
+version = "1.0.0"
+description = "LLM-poisoning obfuscation toolkit: inject semantic noise, opaque predicates, decoy APIs and fake binary symbols that derail AI reverse-engineering agents while remaining invisible to human reviewers."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "NeuroCloak Authors" },
+]
+keywords = [
+    "obfuscation",
+    "anti-reverse-engineering",
+    "anti-ai",
+    "opaque-predicates",
+    "dead-code",
+    "elf",
+    "pe",
+    "binary-analysis",
+    "ast",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Rust",
+    "Topic :: Security",
+    "Topic :: Software Development :: Compilers",
+]
+dependencies = [
+    "typer>=0.9",
+    "rich>=13.0",
+    "lief>=0.13",
+]
+
+[project.optional-dependencies]
+rust-build = ["setuptools-rust>=1.7"]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+neurocloak = "neurocloak.cli:app_main"
+
+[project.urls]
+Homepage = "https://github.com/neurocloak/neurocloak"
+Repository = "https://github.com/neurocloak/neurocloak"
+Issues = "https://github.com/neurocloak/neurocloak/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["neurocloak*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
