@@ -1,0 +1,2 @@
+AWS_ACCESS_KEY_ID is the name of an environment variable.
+This glossary contains no values.
