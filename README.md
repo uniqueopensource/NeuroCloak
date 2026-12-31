@@ -71,3 +71,12 @@ The [14 tests](tests/test_inspection.py) cover header hints, text and binary inp
 ## License
 
 [MIT](LICENSE) © 2026 NeuroCloak Authors
+
+<!-- CONTRIBUTORS:START -->
+<h2>Contributors <a href="https://github.com/uniqueopensource/NeuroCloak/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/NeuroCloak/main/.github/contributors/count.svg" alt="3" height="20" align="top"/></a></h2>
+<p>
+  <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/NeuroCloak/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/qwen-intl" title="qwen-intl"><img src="https://raw.githubusercontent.com/uniqueopensource/NeuroCloak/main/.github/contributors/qwen-intl.svg" width="40" height="40" alt="qwen-intl"/></a>
+  <a href="https://github.com/durgeshmatam" title="durgeshmatam"><img src="https://raw.githubusercontent.com/uniqueopensource/NeuroCloak/main/.github/contributors/durgeshmatam.svg" width="40" height="40" alt="durgeshmatam"/></a>
+</p>
+<!-- CONTRIBUTORS:END -->
