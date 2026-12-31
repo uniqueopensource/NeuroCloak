@@ -46,7 +46,7 @@ classifiers = [
 dependencies = [
     "typer>=0.9",
     "rich>=13.0",
-    "lief>=0.13",
+    "lief>=0.17.2",
 ]
 
 [project.optional-dependencies]

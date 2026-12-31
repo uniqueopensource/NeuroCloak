@@ -12,11 +12,11 @@ crate-type = ["cdylib", "rlib"]
 path = "src/lib.rs"
 
 [dependencies]
-pyo3 = { version = "0.22", features = ["extension-module", "abi3-py311"] }
+pyo3 = { version = "0.29", features = ["extension-module", "abi3-py311"] }
 goblin = "0.9"
 # LIEF's Rust bindings ship as a wheel with a vendored libLIEF.a; the build
 # script below locates it automatically via `python -m pip show lief`.
-lief = "0.14"
+lief = "0.17.6"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 rand = { version = "0.8", features = ["small_rng"] }
