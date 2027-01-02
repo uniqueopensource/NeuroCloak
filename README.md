@@ -1,6 +1,26 @@
-# NeuroCloak
+<div align="center">
 
-NeuroCloak is an experimental obfuscation toolkit for Python source and compiled files. It explores how misleading names and strings affect automated code review. This guide covers **read-only inspection**.
+<h1>NeuroCloak</h1>
+
+**An experimental obfuscation toolkit for Python.**
+
+It explores how misleading names and strings affect automated code review.
+
+[Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/NeuroCloak/issues)
+
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/NeuroCloak?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/NeuroCloak/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
+
+</div>
+
+**Windows, macOS and Linux**
+
+```sh
+git clone https://github.com/uniqueopensource/NeuroCloak
+cd NeuroCloak
+```
+
+This guide covers **read-only inspection**.
 
 A glossary can mention `AWS_ACCESS_KEY_ID` without containing a key. The demo shows why a matching string needs context and how to check that the scan left the file unchanged.
 
