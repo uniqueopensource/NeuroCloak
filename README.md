@@ -8,7 +8,6 @@ It explores how misleading names and strings affect automated code review.
 
 [Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/NeuroCloak/issues)
 
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/NeuroCloak?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/NeuroCloak/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
 </div>
